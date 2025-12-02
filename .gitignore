@@ -1,0 +1,11 @@
+# не коммитим зависимости
+node_modules/
+**/node_modules/
+
+# кеши
+.cache/
+**/.cache/
+
+# сборка
+dist/
+build/

@@ -1,0 +1,2 @@
+ngrok config add-authtoken 360kzNV4XPbFbZPuY0kFqlvl6pL_5wuZ5oHmaxdRSWj5MUvX8
+ngrok http 3000
